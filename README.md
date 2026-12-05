@@ -245,3 +245,7 @@ Gemini: 0.0k tokens utilizados de 1048.6k tokens
 
 ✅ **Resumo final:**
 Este sistema cria um **pipeline automatizado, local e controlado**, onde o ChatGPT atua como **coletor de dados confiáveis** e o Gemini como **sintetizador analítico**.
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
